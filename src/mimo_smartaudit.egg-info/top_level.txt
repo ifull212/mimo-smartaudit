@@ -1,7 +1,0 @@
-__init__
-analyzer
-auditor
-cli
-platform_client
-reporter
-scanner
