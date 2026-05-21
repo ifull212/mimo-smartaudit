@@ -1,0 +1,19 @@
+# MiMo SmartAudit Configuration
+api:
+  key: "${MIMO_API_KEY}"
+  base_url: "https://token-plan-sgp.xiaomimimo.com/v1"
+  model: "mimo-v2.5-pro"
+
+audit:
+  # Minimum severity to include in report
+  min_severity: "informational"
+  # Enable/disable passes
+  pattern_analysis: true
+  deep_reasoning: true
+  cross_function: true
+  # Timeout per pass (seconds)
+  timeout: 120
+
+output:
+  json_report: "audit-report.json"
+  markdown_report: "audit-report.md"

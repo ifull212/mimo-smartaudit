@@ -1,8 +1,14 @@
 __pycache__/
 *.pyc
-*.egg-info/
-.pytest_cache/
+*.pyo
+.env
+*.db
+*.json
+!examples/*.json
+!tests/**/*.json
 dist/
 build/
-*.egg
+*.egg-info/
 .eggs/
+.mypy_cache/
+.pytest_cache/
